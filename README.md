@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 👋 Issa Minta — Professeur
+#  Professeur Issa Minta
 
 **Ingénieur Full-Stack IA autodidacte du Mali 🇲🇱**
 
@@ -11,9 +11,9 @@
 <sub>Self-taught full-stack AI engineer from Mali, building Mande-IA, an AI assistant that speaks Bambara, French and English.</sub>
 
 [![Site](https://img.shields.io/badge/🌐_mintaservices.com-009a44?style=for-the-badge)](https://mintaservices.com)
-[![Mande-IA](https://img.shields.io/badge/🤖_Mande--IA-2dd4bf?style=for-the-badge&labelColor=0d1117)](https://ia.mintaservices.com)
+[![Mande-IA](https://img.shields.io/badge/_Mande--IA-2dd4bf?style=for-the-badge&labelColor=0d1117)](https://ia.mintaservices.com)
 [![Academy](https://img.shields.io/badge/🎓_Academy-e3b341?style=for-the-badge&labelColor=0d1117)](https://mintaservices.com/academy/)
-[![Entrepreneuriat](https://img.shields.io/badge/🚀_Entrepreneuriat-f97316?style=for-the-badge&labelColor=0d1117)](https://mintaservices.com/entrepreneuriat/)
+[![Entrepreneuriat](https://img.shields.io/badge/_Entrepreneuriat-f97316?style=for-the-badge&labelColor=0d1117)](https://mintaservices.com/entrepreneuriat/)
 [![WhatsApp](https://img.shields.io/badge/💬_Mande--IA_sur_WhatsApp-25D366?style=for-the-badge&labelColor=0d1117)](https://wa.me/22392275884?text=I%20ni%20ce)
 
 <br>
@@ -31,15 +31,15 @@
 | 🤖 **[Mande-IA](https://ia.mintaservices.com)** | IA trilingue Bambara · Français · Anglais, sur le web et sur [WhatsApp](https://wa.me/22392275884) · appel vocal en direct · photos et PDF · mode scène avec 10 agents spécialistes · [code source](https://github.com/Professor-minta/Mande-IA) | Node.js · Claude · Gemini · OpenAI Realtime · WhatsApp Cloud API |
 | 🦙 **[Mande-IA v3 hors ligne](https://ollama.com/professor-minta/mande-ia.v3)** | Le modèle qui tourne sans internet, sur un simple ordinateur : `ollama run professor-minta/mande-ia.v3` · Built with Llama | Llama 3.2 3B · Ollama · Open WebUI |
 | 🎓 **[Minta Academy](https://mintaservices.com/academy/)** | Cours gratuits · 10 modules : cloud, VPS, IA locale · [code source](https://github.com/Professor-minta/Minta-Academy) | Markdown · HTML · Nginx |
-| 📊 **[Data-Collections](https://data.mintaservices.com)** | Collecte de voix et de textes en bambara, validée par la communauté · [code source](https://github.com/Professor-minta/Mande-IA/tree/main/data-collections) | Node.js · SQLite · Express |
-| 🚀 **[Entrepreneuriat](https://mintaservices.com/entrepreneuriat/)** | Accompagnement des jeunes entrepreneurs maliens, de l'idée au premier client | Community · WhatsApp |
+|  **[Data-Collections](https://data.mintaservices.com)** | Collecte de voix et de textes en bambara, validée par la communauté · [code source](https://github.com/Professor-minta/Mande-IA/tree/main/data-collections) | Node.js · SQLite · Express |
+|  **[Entrepreneuriat](https://mintaservices.com/entrepreneuriat/)** | Accompagnement des jeunes entrepreneurs maliens, de l'idée au premier client | Community · WhatsApp |
 
 ---
 
 ### 🌱 En ce moment
 
 🧠 Entraîner **Mande-IA v5** avec les voix et les phrases bambara de Data-Collections<br>
-🎓 Lancer la **première promotion de Minta Academy à Bamako** : 12 séances, 15 places<br>
+🎓 Lancer la **première promotion de Minta Academy online teach** : 12 séances, 15 places<br>
 💳 Ouvrir **Mande-IA Pro** au paiement par Orange Money et Moov Money
 
 ---
@@ -70,7 +70,7 @@ Une ⭐ sur [Mande-IA](https://github.com/Professor-minta/Mande-IA) aide le proj
 
 ---
 
-### 📬 Me contacter
+### 📬 nous contacter
 
 📧 contact@mintaservices.com &nbsp;|&nbsp; 📱 +223 77 29 52 59 &nbsp;|&nbsp; 📍 Missira, Ségou, Mali 🇲🇱
 
