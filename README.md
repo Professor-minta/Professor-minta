@@ -1,86 +1,155 @@
-<Profil GitHub du Professeur Issa Minta — Mande-IA, Minta Services et Minta Academy. Créé au Mali. README — GitHub Profile -->
+<!-- Profil GitHub du Professeur Issa Minta : Mande-IA, Minta Services et Minta Academy. Visuels générés par outils/generer-visuels.py -->
 
 <div align="center">
 
-#  Professeur Issa Minta
+<a href="https://ia.mintaservices.com"><img src="assets/profil/banniere.svg" width="100%" alt="Mande-IA, une IA qui parle bambara, français et anglais, par Minta Services"></a>
 
-**Ingénieur Full-Stack IA autodidacte du Mali 🇲🇱**
+### Professeur Issa Minta · Ingénieur Full-Stack IA autodidacte du Mali 🇲🇱
 
 *Créateur de **Mande-IA** · Fondateur de **Minta Services** & **Minta Academy***
 
 <sub>Self-taught full-stack AI engineer from Mali, building Mande-IA, an AI assistant that speaks Bambara, French and English.</sub>
 
-[![Site](https://img.shields.io/badge/🌐_mintaservices.com-009a44?style=for-the-badge)](https://mintaservices.com)
-[![Mande-IA](https://img.shields.io/badge/_Mande--IA-2dd4bf?style=for-the-badge&labelColor=0d1117)](https://ia.mintaservices.com)
-[![Academy](https://img.shields.io/badge/🎓_Academy-e3b341?style=for-the-badge&labelColor=0d1117)](https://mintaservices.com/academy/)
-[![Entrepreneuriat](https://img.shields.io/badge/_Entrepreneuriat-f97316?style=for-the-badge&labelColor=0d1117)](https://mintaservices.com/entrepreneuriat/)
-[![WhatsApp](https://img.shields.io/badge/💬_Mande--IA_sur_WhatsApp-25D366?style=for-the-badge&labelColor=0d1117)](https://wa.me/22392275884?text=I%20ni%20ce)
+<br>
+
+[![Essayer Mande-IA](https://img.shields.io/badge/Essayer_Mande--IA-00e5ff?style=for-the-badge&labelColor=07090f)](https://ia.mintaservices.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp_+223_92_27_58_84-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=07090f)](https://wa.me/22392275884?text=I%20ni%20ce)
+[![Site](https://img.shields.io/badge/mintaservices.com-ffb700?style=for-the-badge&labelColor=07090f)](https://mintaservices.com)
+[![Academy](https://img.shields.io/badge/Minta_Academy-e8953a?style=for-the-badge&labelColor=07090f)](https://mintaservices.com/academy/)
+
+</div>
 
 <br>
 
-<img src="assets/mande-ia-agents.gif" width="260" alt="Démonstration : Mande-IA reçoit une instruction, consulte ses agents Historien et Marketing, puis répond à voix haute">
+## ✦ Comment Mande-IA fonctionne
 
-<sub>Mande-IA et ses agents, en 30 secondes</sub>
+<div align="center">
+<img src="assets/profil/parcours.svg" width="100%" alt="1. Tu demandes par texte, voix, photo ou PDF. 2. Mande-IA choisit le modèle. 3. Les agents travaillent. 4. La réponse arrive mot à mot, à voix haute ou dans WhatsApp.">
+</div>
 
----
-
-### 🔥 Ce que je construis
-
-| Projet | Description | Stack |
-|--------|-------------|-------|
-| 🤖 **[Mande-IA](https://ia.mintaservices.com)** | IA trilingue Bambara · Français · Anglais, sur le web et sur [WhatsApp](https://wa.me/22392275884) · appel vocal en direct · photos et PDF · mode scène avec 10 agents spécialistes · [code source](https://github.com/Professor-minta/Mande-IA) | Node.js · Claude · Gemini · OpenAI Realtime · WhatsApp Cloud API |
-| 🦙 **[Mande-IA v3 hors ligne](https://ollama.com/professor-minta/mande-ia.v3)** | Le modèle qui tourne sans internet, sur un simple ordinateur : `ollama run professor-minta/mande-ia.v3` · Built with Llama | Llama 3.2 3B · Ollama · Open WebUI |
-| 🎓 **[Minta Academy](https://mintaservices.com/academy/)** | Cours gratuits · 10 modules : cloud, VPS, IA locale · [code source](https://github.com/Professor-minta/Minta-Academy) | Markdown · HTML · Nginx |
-|  **[Data-Collections](https://data.mintaservices.com)** | Collecte de voix et de textes en bambara, validée par la communauté · [code source](https://github.com/Professor-minta/Mande-IA/tree/main/data-collections) | Node.js · SQLite · Express |
-|  **[Entrepreneuriat](https://mintaservices.com/entrepreneuriat/)** | Accompagnement des jeunes entrepreneurs maliens, de l'idée au premier client | Community · WhatsApp |
-
----
-
-### 🌱 En ce moment
-
-🧠 Entraîner **Mande-IA v5** avec les voix et les phrases bambara de Data-Collections<br>
-🎓 Lancer la **première promotion de Minta Academy online teach** : 12 séances, 15 places<br>
-💳 Ouvrir **Mande-IA Pro** au paiement par Orange Money et Moov Money
-
----
-
-### 🤝 Contribuer
-
-Tu parles bambara ? Lis quelques phrases à voix haute sur **[data.mintaservices.com](https://data.mintaservices.com)** : chaque voix validée apprend à Mande-IA.<br>
-Une ⭐ sur [Mande-IA](https://github.com/Professor-minta/Mande-IA) aide le projet à être vu.
-
----
-
-### 🛠️ Stack
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white)
 <br>
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![WhatsApp](https://img.shields.io/badge/WhatsApp_Cloud_API-25D366?style=flat-square&logo=whatsapp&logoColor=white)
 
----
+<table>
+<tr>
+<td width="50%"><a href="https://ia.mintaservices.com"><img src="assets/profil/carte-chat.svg" width="100%" alt="Chat en streaming : la réponse s'écrit mot à mot, en bambara, français ou anglais"></a></td>
+<td width="50%"><a href="https://ia.mintaservices.com"><img src="assets/profil/carte-appel.svg" width="100%" alt="Appel vocal en direct : Mande-IA écoute, réfléchit et répond à voix haute"></a></td>
+</tr>
+<tr>
+<td><a href="https://ia.mintaservices.com/scene"><img src="assets/profil/carte-scene.svg" width="100%" alt="Mode scène avec 13 agents, projeté au mur"></a></td>
+<td><a href="https://wa.me/22392275884?text=I%20ni%20ce"><img src="assets/profil/carte-whatsapp.svg" width="100%" alt="Mande-IA sur WhatsApp au +223 92 27 58 84"></a></td>
+</tr>
+<tr>
+<td><a href="https://ia.mintaservices.com/services"><img src="assets/profil/carte-sites.svg" width="100%" alt="Créateur de sites vitrines sur nom.mintaservices.com"></a></td>
+<td><a href="https://ia.mintaservices.com"><img src="assets/profil/carte-fichiers.svg" width="100%" alt="Photos et PDF : Mande-IA les lit et les explique"></a></td>
+</tr>
+<tr>
+<td><a href="https://ia.mintaservices.com"><img src="assets/profil/carte-modeles.svg" width="100%" alt="Choix du modèle : Mande-IA v3, Rapide, Pro ou Souverain"></a></td>
+<td><a href="https://ollama.com/professor-minta/mande-ia.v3"><img src="assets/profil/carte-hors-ligne.svg" width="100%" alt="Mande-IA v3 hors ligne avec Ollama"></a></td>
+</tr>
+</table>
 
-### 📬 nous contacter
+<details>
+<summary><b>▶ Voir Mande-IA et ses agents en 30 secondes</b></summary>
+<br>
+<div align="center">
+<img src="assets/mande-ia-agents.gif" width="300" alt="Démonstration : Mande-IA reçoit une instruction, consulte ses agents Historien et Marketing, puis répond à voix haute">
+</div>
+</details>
 
-📧 contact@mintaservices.com &nbsp;|&nbsp; 📱 +223 77 29 52 59 &nbsp;|&nbsp; 📍 Missira, Ségou, Mali 🇲🇱
+<br>
 
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@mintaservices)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@mintaservices)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/mintaservices)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/mintaservices)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/company/mintaservices)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/mintaservice_s)
+## ✦ Prix en FCFA
 
-*Inspirer · Innover · Autonomiser la Jeunesse Malienne*
+<div align="center">
+<a href="https://ia.mintaservices.com/paiement.html"><img src="assets/profil/tarifs.svg" width="100%" alt="Gratuit : 5 questions par jour. Pro Semaine 1 000 FCFA, Pro Mois 3 000 FCFA, Pro 3 mois 8 000 FCFA. Orange Money, Moov Money, Wave."></a>
+</div>
+
+<br>
+
+## ✦ L'écosystème Minta Services
+
+<table>
+<tr>
+<td width="50%"><a href="https://mintaservices.com"><img src="assets/profil/eco-site.svg" width="100%" alt="mintaservices.com"></a></td>
+<td width="50%"><a href="https://mintaservices.com/academy/"><img src="assets/profil/eco-academy.svg" width="100%" alt="Minta Academy : formation en direct, 15 places, du 11 au 28 janvier 2027"></a></td>
+</tr>
+<tr>
+<td><a href="https://ia.mintaservices.com/services"><img src="assets/profil/eco-affiliation.svg" width="100%" alt="Programme d'affiliation : 15 % des achats des filleuls pendant 12 mois"></a></td>
+<td><a href="https://data.mintaservices.com"><img src="assets/profil/eco-data.svg" width="100%" alt="Data-Collections : voix et phrases en bambara"></a></td>
+</tr>
+<tr>
+<td><a href="https://ia.mintaservices.com/services"><img src="assets/profil/eco-services.svg" width="100%" alt="Domaines, VPS et e-mail professionnel en FCFA"></a></td>
+<td><a href="https://mintaservices.com/entrepreneuriat/"><img src="assets/profil/eco-entrepreneuriat.svg" width="100%" alt="Minta Entrepreneuriat"></a></td>
+</tr>
+</table>
+
+<br>
+
+## ✦ Projets
+
+| Projet | En bref | Stack |
+|:--|:--|:--|
+| **[Mande-IA](https://github.com/Professor-minta/Mande-IA)** | IA trilingue sur le web et WhatsApp : chat en streaming, appel vocal, mode scène, sites, affiliation | Node.js · Claude · Gemini · OpenAI Realtime · WhatsApp Cloud API |
+| **[mande-ia.v3](https://ollama.com/professor-minta/mande-ia.v3)** | Le modèle qui tourne sans internet : `ollama run professor-minta/mande-ia.v3` · Built with Llama | Llama 3.2 3B · Ollama · Open WebUI |
+| **[Minta Academy](https://github.com/Professor-minta/Minta-Academy)** | Formation pratique : domaine, VPS, aaPanel, IA locale, GitHub | Markdown · HTML · Nginx |
+| **[Data-Collections](https://github.com/Professor-minta/Mande-IA/tree/main/data-collections)** | Voix et textes en bambara, validés par la communauté | Node.js · Express · SQLite |
+| **[minta-services](https://github.com/Professor-minta/minta-services)** | Le site mintaservices.com et la bulle Mande-IA | HTML · CSS · JavaScript |
+
+<br>
+
+## ✦ En ce moment
+
+- 🧠 Entraîner **Mande-IA v5** avec les voix et les phrases bambara de Data-Collections
+- 🎓 Préparer la **formation en direct de Minta Academy** : 15 places, du 11 au 28 janvier 2027
+- 🤝 Ouvrir le **programme d'affiliation** : 15 % pendant 12 mois, payés en Orange Money, Moov Money ou Wave
+
+<br>
+
+## ✦ Contribuer
+
+> **Tu parles bambara ?** Lis quelques phrases à voix haute sur **[data.mintaservices.com](https://data.mintaservices.com)** : chaque voix validée apprend à Mande-IA.
+> Une ⭐ sur **[Mande-IA](https://github.com/Professor-minta/Mande-IA)** aide le projet à être vu.
+
+<br>
+
+## ✦ Stack
+
+<div align="center">
+
+![Node.js](https://img.shields.io/badge/Node.js-0d121c?style=for-the-badge&logo=node.js&logoColor=5FA04E)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d121c?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-0d121c?style=for-the-badge&logo=python&logoColor=3776AB)
+![SQLite](https://img.shields.io/badge/SQLite-0d121c?style=for-the-badge&logo=sqlite&logoColor=4FA3D1)
+![Nginx](https://img.shields.io/badge/Nginx-0d121c?style=for-the-badge&logo=nginx&logoColor=009639)
+![Linux](https://img.shields.io/badge/Linux-0d121c?style=for-the-badge&logo=linux&logoColor=FCC624)
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0d121c?style=for-the-badge&logo=digitalocean&logoColor=0080FF)
+<br>
+![Claude](https://img.shields.io/badge/Claude-0d121c?style=for-the-badge&logo=anthropic&logoColor=D97757)
+![Gemini](https://img.shields.io/badge/Gemini-0d121c?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
+![OpenAI](https://img.shields.io/badge/OpenAI_Realtime-0d121c?style=for-the-badge&logo=openai&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-0d121c?style=for-the-badge&logo=ollama&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-0d121c?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![WhatsApp](https://img.shields.io/badge/WhatsApp_Cloud_API-0d121c?style=for-the-badge&logo=whatsapp&logoColor=25D366)
+
+</div>
+
+<br>
+
+## ✦ Nous contacter
+
+<div align="center">
+
+📧 **[contact@mintaservices.com](mailto:contact@mintaservices.com)** &nbsp;·&nbsp; 📱 **+223 77 29 52 59** &nbsp;·&nbsp; 📍 Missira, Ségou, Mali 🇲🇱
+
+[![YouTube](https://img.shields.io/badge/YouTube-0d121c?style=for-the-badge&logo=youtube&logoColor=FF0000)](https://www.youtube.com/@mintaservices)
+[![TikTok](https://img.shields.io/badge/TikTok-0d121c?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@mintaservices)
+[![Facebook](https://img.shields.io/badge/Facebook-0d121c?style=for-the-badge&logo=facebook&logoColor=1877F2)](https://www.facebook.com/mintaservices)
+[![Instagram](https://img.shields.io/badge/Instagram-0d121c?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/mintaservices)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d121c?style=for-the-badge&logoColor=0A66C2)](https://www.linkedin.com/company/mintaservices)
+[![X](https://img.shields.io/badge/X-0d121c?style=for-the-badge&logo=x&logoColor=white)](https://x.com/mintaservice_s)
+
+<br>
+
+<sub><i>Inspirer · Innover · Autonomiser la Jeunesse Malienne</i></sub>
 
 </div>
