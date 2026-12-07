@@ -39,6 +39,10 @@ ICONES = {
     "academie": '<path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v5c1.5 1.6 3.4 2.4 5.5 2.4s4-.8 5.5-2.4v-5M21.5 9v5.5"/>',
     "onde": '<path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 10.5v3"/>',
     "affiliation": '<circle cx="8" cy="8" r="3"/><circle cx="17" cy="15.5" r="3"/><path d="M5 20c0-2.6 1.4-4.4 3-5M10.6 9.6l3.9 4.3M14 5.5h5.5V11"/>',
+    "bouclier": '<path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.3-4.6"/>',
+    "cle": '<circle cx="8" cy="15" r="4"/><path d="M10.9 12.1 19 4M15.5 7.5l2.5 2.5M17.5 5.5 20 8"/>',
+    "loupe": '<circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5M8 10.5h5M10.5 8v5"/>',
+    "serveur": '<rect x="4" y="3.5" width="16" height="7" rx="1.6"/><rect x="4" y="13.5" width="16" height="7" rx="1.6"/><path d="M7.5 7h.01M7.5 17h.01M11 7h5.5M11 17h5.5"/>',
     "fusee": '<path d="M12 3c3.5 2 5 5.6 4.5 10.5l-2 2.5h-5l-2-2.5C7 8.6 8.5 5 12 3z"/><circle cx="12" cy="9.5" r="1.6"/><path d="M9.5 16l-2.5 4M14.5 16l2.5 4M12 16v5"/>',
 }
 
@@ -242,9 +246,50 @@ def cartes():
     carte("eco-services", "DOMAINES · VPS · E-MAIL", [".com 12 500 FCFA/an, VPS dès", "6 000 FCFA/mois, e-mail pro."], BLEU, "puce")
 
 
+def boite(x, y, w, h, titre, sous, c):
+    return (
+        f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="{CARTE}" stroke="{c}" stroke-opacity="0.45" stroke-width="2"/>'
+        f'<text x="{x + w / 2}" y="{y + h / 2 - 4}" text-anchor="middle" font-family="{MONO}" font-size="19" font-weight="700" fill="{TEXTE}">{esc(titre)}</text>'
+        f'<text x="{x + w / 2}" y="{y + h / 2 + 24}" text-anchor="middle" font-family="{SANS}" font-size="17" fill="{DOUX}">{esc(sous)}</text>'
+    )
+
+
+def architecture():
+    w, h = 1280, 700
+    style = ".f{stroke-dasharray:6 8;animation:f 1s linear infinite}@keyframes f{to{stroke-dashoffset:-14}}"
+    c = [f'<rect width="{w}" height="{h}" rx="26" fill="{FOND}" stroke="{BORD}" stroke-width="2"/>']
+    c.append(f'<text x="48" y="64" font-family="{MONO}" font-size="20" letter-spacing="4" fill="{DOUX}">CE QUE JE CONSTRUIS ET ADMINISTRE, DE BOUT EN BOUT</text>')
+    entrees = [("Web", "ia.mintaservices.com"), ("WhatsApp", "Cloud API Meta"), ("Mode scène", "/scene projeté"), ("Appel vocal", "WebSocket temps réel")]
+    for i, (t, st) in enumerate(entrees):
+        c.append(boite(48 + i * 302, 96, 278, 78, t, st, CYAN))
+    c.append(f'<path class="f" d="M640 176V214" stroke="{CYAN}" stroke-width="3" fill="none"/>')
+    c.append(boite(48, 216, 1184, 78, "DNS Namecheap  →  Nginx  ·  HTTPS Let's Encrypt  ·  proxy WebSocket", "porte d'entrée unique, chiffrée", OR))
+    c.append(f'<path class="f" d="M640 296V330" stroke="{OR}" stroke-width="3" fill="none"/>')
+    c.append(f'<rect x="48" y="332" width="1184" height="236" rx="18" fill="none" stroke="{TEAL}" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="4 6"/>')
+    c.append(f'<text x="72" y="366" font-family="{MONO}" font-size="17" letter-spacing="3" fill="{TEAL}">VPS DIGITALOCEAN · UBUNTU · ADMINISTRÉ AVEC AAPANEL</text>')
+    apps = [("Mande-IA", "Node.js · SQLite"), ("Data-Collections", "Node.js · Express"), ("Studio direct", "Node.js · RTMP"), ("Sites + e-mail", "Nginx · serveur mail")]
+    for i, (t, st) in enumerate(apps):
+        c.append(boite(72 + i * 290, 386, 270, 78, t, st, TEAL))
+    c.append(boite(72, 476, 560, 74, "Secrets dans .env, hors Git", "webhooks signés HMAC-SHA256", VERT))
+    c.append(boite(648, 476, 560, 74, "Sauvegarde locale chaque nuit", "copie automatique du serveur", VERT))
+    bas = [("Tunnels 3x-ui · VLESS", "trafic chiffré", VIOLET), ("IA hors ligne · Ollama", "mande-ia.v3 · Llama 3.2", ROSE), ("API IA", "Claude · Gemini · OpenAI · Djelia", BLEU)]
+    for i, (t, st, col) in enumerate(bas):
+        c.append(boite(48 + i * 402, 590, 382, 78, t, st, col))
+    (SORTIE / "architecture.svg").write_text(svg(w, h, "".join(c), "", style), encoding="utf-8")
+
+
+def defense():
+    carte("def-infra", "INFRA SOUVERAINE", ["VPS administrés avec aaPanel,", "HTTPS partout, tunnels VLESS."], TEAL, "serveur", badge="BUILDER")
+    carte("def-iam", "IDENTITÉS ET ACCÈS", ["Connexion déléguée à Google OAuth,", "plutôt que des mots de passe maison."], OR, "cle")
+    carte("def-secrets", "SECRETS ET WEBHOOKS", ["Clés dans .env, jamais dans Git ;", "webhooks vérifiés HMAC-SHA256."], VERT, "bouclier", badge="DEFENDER")
+    carte("def-osint", "OSINT ÉTHIQUE", ["Maigret pour voir sa propre exposition", "et former à l'hygiène numérique."], VIOLET, "loupe")
+
+
 if __name__ == "__main__":
     SORTIE.mkdir(parents=True, exist_ok=True)
     banniere()
     parcours()
     tarifs()
     cartes()
+    architecture()
+    defense()

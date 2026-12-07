@@ -8,6 +8,8 @@
 
 *Créateur de **Mande-IA** · Fondateur de **Minta Services** & **Minta Academy***
 
+**Builder & Defender** · infrastructure souveraine, IA et sécurité appliquée
+
 <sub>Self-taught full-stack AI engineer from Mali, building Mande-IA, an AI assistant that speaks Bambara, French and English.</sub>
 
 <br>
@@ -18,6 +20,27 @@
 [![Academy](https://img.shields.io/badge/Minta_Academy-e8953a?style=for-the-badge&labelColor=07090f)](https://mintaservices.com/academy/)
 
 </div>
+
+<br>
+
+## ✦ Builder & Defender
+
+Je ne suis pas un simple utilisateur d'outils : je construis, j'héberge et je protège moi-même toute la chaîne, du nom de domaine au modèle d'IA, sur mes propres serveurs.
+
+<div align="center">
+<img src="assets/profil/architecture.svg" width="100%" alt="Architecture : Web, WhatsApp, mode scène et appel vocal passent par le DNS Namecheap et Nginx en HTTPS, vers un VPS DigitalOcean administré avec aaPanel qui fait tourner Mande-IA, Data-Collections, le studio et les sites. Secrets hors Git, webhooks signés, sauvegarde chaque nuit, tunnels 3x-ui VLESS, IA hors ligne avec Ollama.">
+</div>
+
+<table>
+<tr>
+<td width="50%"><img src="assets/profil/def-infra.svg" width="100%" alt="Infrastructure souveraine : VPS administrés avec aaPanel, HTTPS partout, tunnels VLESS"></td>
+<td width="50%"><img src="assets/profil/def-iam.svg" width="100%" alt="Identités et accès : connexion déléguée à Google OAuth"></td>
+</tr>
+<tr>
+<td><img src="assets/profil/def-secrets.svg" width="100%" alt="Secrets et webhooks : clés dans .env hors de Git, webhooks vérifiés HMAC-SHA256"></td>
+<td><img src="assets/profil/def-osint.svg" width="100%" alt="OSINT éthique : Maigret pour voir sa propre exposition et former à l'hygiène numérique"></td>
+</tr>
+</table>
 
 <br>
 
@@ -123,6 +146,10 @@
 ![Nginx](https://img.shields.io/badge/Nginx-0d121c?style=for-the-badge&logo=nginx&logoColor=009639)
 ![Linux](https://img.shields.io/badge/Linux-0d121c?style=for-the-badge&logo=linux&logoColor=FCC624)
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0d121c?style=for-the-badge&logo=digitalocean&logoColor=0080FF)
+![aaPanel](https://img.shields.io/badge/aaPanel-0d121c?style=for-the-badge&logoColor=20A53A)
+![Let's Encrypt](https://img.shields.io/badge/Let's_Encrypt-0d121c?style=for-the-badge&logo=letsencrypt&logoColor=FFA400)
+![3x-ui VLESS](https://img.shields.io/badge/3x--ui_VLESS-0d121c?style=for-the-badge&logo=v2ray&logoColor=white)
+![Google OAuth](https://img.shields.io/badge/Google_OAuth-0d121c?style=for-the-badge&logo=google&logoColor=4285F4)
 <br>
 ![Claude](https://img.shields.io/badge/Claude-0d121c?style=for-the-badge&logo=anthropic&logoColor=D97757)
 ![Gemini](https://img.shields.io/badge/Gemini-0d121c?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
