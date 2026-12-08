@@ -114,8 +114,9 @@ Je ne suis pas un simple utilisateur d'outils : je construis, j'héberge et je p
 |:--|:--|:--|
 | **[Mande-IA](https://github.com/Professor-minta/Mande-IA)** | IA trilingue sur le web et WhatsApp : chat en streaming, appel vocal, mode scène, sites, affiliation | Node.js · Claude · Gemini · OpenAI Realtime · WhatsApp Cloud API |
 | **[mande-ia.v3](https://ollama.com/professor-minta/mande-ia.v3)** | Le modèle qui tourne sans internet : `ollama run professor-minta/mande-ia.v3` · Built with Llama | Llama 3.2 3B · Ollama · Open WebUI |
-| **[Minta Academy](https://github.com/Professor-minta/Minta-Academy)** | Formation pratique : domaine, VPS, aaPanel, IA locale, GitHub | Markdown · HTML · Nginx |
+| **[Minta Academy](https://github.com/Professor-minta/Minta-Academy)** | Formation pratique pour les jeunes : nom de domaine et DNS, serveurs cloud DigitalOcean, aaPanel, IA locale, GitHub | Markdown · HTML · Nginx |
 | **[Data-Collections](https://github.com/Professor-minta/Mande-IA/tree/main/data-collections)** | Voix et textes en bambara, validés par la communauté | Node.js · Express · SQLite |
+| **[mande-ia-bambara-lexicon](https://huggingface.co/datasets/Professorminta/mande-ia-bambara-lexicon)** | Dataset ouvert sur Hugging Face : phrases du quotidien en bambara, français et anglais · CC BY 4.0 | JSONL · 🤗 Datasets |
 | **[minta-services](https://github.com/Professor-minta/minta-services)** | Le site mintaservices.com et la bulle Mande-IA | HTML · CSS · JavaScript |
 
 <br>
@@ -131,6 +132,7 @@ Je ne suis pas un simple utilisateur d'outils : je construis, j'héberge et je p
 ## ✦ Contribuer
 
 > **Tu parles bambara ?** Lis quelques phrases à voix haute sur **[data.mintaservices.com](https://data.mintaservices.com)** : chaque voix validée apprend à Mande-IA.
+> Le premier lexique trilingue est ouvert à tous sur **[Hugging Face](https://huggingface.co/datasets/Professorminta/mande-ia-bambara-lexicon)** : corrections et ajouts bienvenus.
 > Une ⭐ sur **[Mande-IA](https://github.com/Professor-minta/Mande-IA)** aide le projet à être vu.
 
 <br>
@@ -155,7 +157,7 @@ Je ne suis pas un simple utilisateur d'outils : je construis, j'héberge et je p
 ![Gemini](https://img.shields.io/badge/Gemini-0d121c?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
 ![OpenAI](https://img.shields.io/badge/OpenAI_Realtime-0d121c?style=for-the-badge&logo=openai&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-0d121c?style=for-the-badge&logo=ollama&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-0d121c?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-0d121c?style=for-the-badge&logo=huggingface&logoColor=FFD21E)](https://huggingface.co/Professorminta)
 ![WhatsApp](https://img.shields.io/badge/WhatsApp_Cloud_API-0d121c?style=for-the-badge&logo=whatsapp&logoColor=25D366)
 
 </div>
