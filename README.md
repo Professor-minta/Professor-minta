@@ -174,7 +174,7 @@ Je ne suis pas un simple utilisateur d'outils : je construis, j'héberge et je p
 [![TikTok](https://img.shields.io/badge/TikTok-0d121c?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@mintaservices)
 [![Facebook](https://img.shields.io/badge/Facebook-0d121c?style=for-the-badge&logo=facebook&logoColor=1877F2)](https://www.facebook.com/mintaservices)
 [![Instagram](https://img.shields.io/badge/Instagram-0d121c?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/mintaservices)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d121c?style=for-the-badge&logoColor=0A66C2)](https://www.linkedin.com/company/mintaservices)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d121c?style=for-the-badge&logoColor=0A66C2)](https://www.linkedin.com/in/mintaservices)
 [![X](https://img.shields.io/badge/X-0d121c?style=for-the-badge&logo=x&logoColor=white)](https://x.com/mintaservice_s)
 
 <br>
