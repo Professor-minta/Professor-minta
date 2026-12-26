@@ -235,8 +235,8 @@ def cartes():
     carte("carte-whatsapp", "MANDE-IA SUR WHATSAPP", ["+223 92 27 58 84 : leçons, menus", "et réponses dans WhatsApp."], VERT, "whatsapp")
     carte("carte-sites", "CRÉATEUR DE SITES", ["Ton site vitrine sur", "nom.mintaservices.com, en parlant."], ORANGE, "site")
     carte("carte-fichiers", "PHOTOS ET PDF", ["Envoie une photo ou un document :", "Mande-IA le lit et l'explique."], BLEU, "doc")
-    carte("carte-modeles", "CHOIX DU MODÈLE", ["Mande-IA v3, Rapide, Pro, ou", "Souverain qui tourne au Mali."], ROSE, "modeles")
-    carte("carte-hors-ligne", "HORS LIGNE · OLLAMA", ["ollama run", "professor-minta/mande-ia.v3"], TEAL, "puce", badge="LLAMA 3.2")
+    carte("carte-modeles", "CHOIX DU MODÈLE", ["Mande-IA v3, v4, Rapide, Pro,", "ou Souverain qui tourne au Mali."], ROSE, "modeles")
+    carte("carte-hors-ligne", "HORS LIGNE · OLLAMA", ["ollama run", "professor-minta/mande-ia.v4"], TEAL, "puce", badge="LLAMA 3.1 8B")
 
     carte("eco-site", "MINTASERVICES.COM", ["Le site de Minta Services :", "IA, sites web, domaines, VPS."], CYAN, "globe")
     carte("eco-academy", "MINTA ACADEMY", ["Formation en direct, 15 places,", "du 11 au 28 janvier 2027."], OR, "academie", badge="2027")
@@ -272,7 +272,7 @@ def architecture():
         c.append(boite(72 + i * 290, 386, 270, 78, t, st, TEAL))
     c.append(boite(72, 476, 560, 74, "Secrets dans .env, hors Git", "webhooks signés HMAC-SHA256", VERT))
     c.append(boite(648, 476, 560, 74, "Sauvegarde locale chaque nuit", "copie automatique du serveur", VERT))
-    bas = [("Tunnels 3x-ui · VLESS", "trafic chiffré", VIOLET), ("IA hors ligne · Ollama", "mande-ia.v3 · Llama 3.2", ROSE), ("API IA", "Claude · Gemini · OpenAI · Djelia", BLEU)]
+    bas = [("Tunnels 3x-ui · VLESS", "trafic chiffré", VIOLET), ("IA hors ligne · Ollama", "mande-ia.v4 · Llama 3.1 8B", ROSE), ("API IA", "Claude · Gemini · OpenAI · Djelia", BLEU)]
     for i, (t, st, col) in enumerate(bas):
         c.append(boite(48 + i * 402, 590, 382, 78, t, st, col))
     (SORTIE / "architecture.svg").write_text(svg(w, h, "".join(c), "", style), encoding="utf-8")
