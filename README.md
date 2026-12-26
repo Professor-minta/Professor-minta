@@ -28,7 +28,7 @@
 Je ne suis pas un simple utilisateur d'outils : je construis, j'héberge et je protège moi-même toute la chaîne, du nom de domaine au modèle d'IA, sur mes propres serveurs.
 
 <div align="center">
-<img src="assets/profil/architecture.svg" width="100%" alt="Architecture : Web, WhatsApp, mode scène et appel vocal passent par le DNS Namecheap et Nginx en HTTPS, vers un VPS DigitalOcean administré avec aaPanel qui fait tourner Mande-IA, Data-Collections, le studio et les sites. Secrets hors Git, webhooks signés, sauvegarde chaque nuit, tunnels 3x-ui VLESS, IA hors ligne avec Ollama.">
+<img src="assets/profil/architecture.svg" width="100%" alt="Architecture : Web, WhatsApp, mode scène et appel vocal passent par le DNS Namecheap et Nginx en HTTPS, vers un VPS DigitalOcean administré avec aaPanel qui fait tourner Mande-IA, Data-Collections, le studio et les sites. Secrets hors Git, webhooks signés, sauvegarde chaque nuit, tunnels 3x-ui VLESS, IA hors ligne avec Ollama (mande-ia.v4).">
 </div>
 
 <table>
@@ -67,7 +67,7 @@ Je ne suis pas un simple utilisateur d'outils : je construis, j'héberge et je p
 </tr>
 <tr>
 <td><a href="https://ia.mintaservices.com"><img src="assets/profil/carte-modeles.svg" width="100%" alt="Choix du modèle : Mande-IA v3, Rapide, Pro ou Souverain"></a></td>
-<td><a href="https://ollama.com/professor-minta/mande-ia.v3"><img src="assets/profil/carte-hors-ligne.svg" width="100%" alt="Mande-IA v3 hors ligne avec Ollama"></a></td>
+<td><a href="https://ollama.com/professor-minta/mande-ia.v4"><img src="assets/profil/carte-hors-ligne.svg" width="100%" alt="Mande-IA v4 hors ligne avec Ollama"></a></td>
 </tr>
 </table>
 
@@ -113,7 +113,8 @@ Je ne suis pas un simple utilisateur d'outils : je construis, j'héberge et je p
 | Projet | En bref | Stack |
 |:--|:--|:--|
 | **[Mande-IA](https://github.com/Professor-minta/Mande-IA)** | IA trilingue sur le web et WhatsApp : chat en streaming, appel vocal, mode scène, sites, affiliation | Node.js · Claude · Gemini · OpenAI Realtime · WhatsApp Cloud API |
-| **[mande-ia.v3](https://ollama.com/professor-minta/mande-ia.v3)** | Le modèle qui tourne sans internet : `ollama run professor-minta/mande-ia.v3` · Built with Llama | Llama 3.2 3B · Ollama · Open WebUI |
+| **[mande-ia.v4](https://ollama.com/professor-minta/mande-ia.v4)** | Le modèle le plus fort, sans internet : `ollama run professor-minta/mande-ia.v4` · [fiche Hugging Face](https://huggingface.co/Professorminta/mande-ia.v4) · Built with Llama | Llama 3.1 8B · Ollama · Open WebUI |
+| **[mande-ia.v3](https://ollama.com/professor-minta/mande-ia.v3)** | La version légère, sans internet : `ollama run professor-minta/mande-ia.v3` · Built with Llama | Llama 3.2 3B · Ollama · Open WebUI |
 | **[Minta Academy](https://github.com/Professor-minta/Minta-Academy)** | Formation pratique pour les jeunes : nom de domaine et DNS, serveurs cloud DigitalOcean, aaPanel, IA locale, GitHub | Markdown · HTML · Nginx |
 | **[Data-Collections](https://github.com/Professor-minta/Mande-IA/tree/main/data-collections)** | Voix et textes en bambara, validés par la communauté | Node.js · Express · SQLite |
 | **[mande-ia-bambara-lexicon](https://huggingface.co/datasets/Professorminta/mande-ia-bambara-lexicon)** | Dataset ouvert sur Hugging Face : phrases du quotidien en bambara, français et anglais · CC BY 4.0 | JSONL · 🤗 Datasets |
@@ -168,7 +169,7 @@ Je ne suis pas un simple utilisateur d'outils : je construis, j'héberge et je p
 
 <div align="center">
 
-📧 **[contact@mintaservices.com](mailto:contact@mintaservices.com)** &nbsp;·&nbsp; 📱 **+223 77 29 52 59** &nbsp;·&nbsp; 📍 Missira, Ségou, Mali 🇲🇱
+📧 **[issa@mintaservices.com](mailto:issa@mintaservices.com)** &nbsp;·&nbsp; 📱 **+223 77 29 52 59** &nbsp;·&nbsp; 📍 Missira, Ségou, Mali 🇲🇱
 
 [![YouTube](https://img.shields.io/badge/YouTube-0d121c?style=for-the-badge&logo=youtube&logoColor=FF0000)](https://www.youtube.com/@mintaservices)
 [![TikTok](https://img.shields.io/badge/TikTok-0d121c?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@mintaservices)
