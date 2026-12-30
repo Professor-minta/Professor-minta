@@ -113,8 +113,8 @@ Je ne suis pas un simple utilisateur d'outils : je construis, j'héberge et je p
 | Projet | En bref | Stack |
 |:--|:--|:--|
 | **[Mande-IA](https://github.com/Professor-minta/Mande-IA)** | IA trilingue sur le web et WhatsApp : chat en streaming, appel vocal, mode scène, sites, affiliation | Node.js · Claude · Gemini · OpenAI Realtime · WhatsApp Cloud API |
-| **[mande-ia.v4](https://ollama.com/professor-minta/mande-ia.v4)** | Le modèle le plus fort, sans internet : `ollama run professor-minta/mande-ia.v4` · [fiche Hugging Face](https://huggingface.co/Professorminta/mande-ia.v4) · Built with Llama | Llama 3.1 8B · Ollama · Open WebUI |
-| **[mande-ia.v3](https://ollama.com/professor-minta/mande-ia.v3)** | La version légère, sans internet : `ollama run professor-minta/mande-ia.v3` · Built with Llama | Llama 3.2 3B · Ollama · Open WebUI |
+| **[mande-ia.v4](https://ollama.com/professor-minta/mande-ia.v4)** | Le modèle le plus fort, sans internet (Llama 3.1 8B avec le prompt de Mande-IA, pas encore entraîné) : `ollama run professor-minta/mande-ia.v4` · [fiche Hugging Face](https://huggingface.co/Professorminta/mande-ia.v4) · Built with Llama | Llama 3.1 8B · Ollama · Open WebUI |
+| **[mande-ia.v3](https://ollama.com/professor-minta/mande-ia.v3)** | La version légère, sans internet (Llama 3.2 3B avec le prompt de Mande-IA, pas encore entraîné) : `ollama run professor-minta/mande-ia.v3` · Built with Llama | Llama 3.2 3B · Ollama · Open WebUI |
 | **[Minta Academy](https://github.com/Professor-minta/Minta-Academy)** | Formation pratique pour les jeunes : nom de domaine et DNS, serveurs cloud DigitalOcean, aaPanel, IA locale, GitHub | Markdown · HTML · Nginx |
 | **[Data-Collections](https://github.com/Professor-minta/Mande-IA/tree/main/data-collections)** | Voix et textes en bambara, validés par la communauté | Node.js · Express · SQLite |
 | **[mande-ia-bambara-lexicon](https://huggingface.co/datasets/Professorminta/mande-ia-bambara-lexicon)** | Dataset ouvert sur Hugging Face : phrases du quotidien en bambara, français et anglais · CC BY 4.0 | JSONL · 🤗 Datasets |
@@ -124,7 +124,7 @@ Je ne suis pas un simple utilisateur d'outils : je construis, j'héberge et je p
 
 ## ✦ En ce moment
 
-- 🧠 Entraîner **Mande-IA v5** avec les voix et les phrases bambara de Data-Collections
+- 🧠 Préparer **Mande-IA v5**, une expérience pas encore publiée, et une [évaluation du bambara](https://github.com/Professor-minta/Mande-IA/tree/main/evaluation) notée par des locuteurs
 - 🎓 Préparer la **formation en direct de Minta Academy** : 15 places, du 11 au 28 janvier 2027
 - 🤝 Ouvrir le **programme d'affiliation** : 15 % pendant 12 mois, payés en Orange Money, Moov Money ou Wave
 
@@ -132,8 +132,8 @@ Je ne suis pas un simple utilisateur d'outils : je construis, j'héberge et je p
 
 ## ✦ Contribuer
 
-> **Tu parles bambara ?** Lis quelques phrases à voix haute sur **[data.mintaservices.com](https://data.mintaservices.com)** : chaque voix validée apprend à Mande-IA.
-> Le premier lexique trilingue est ouvert à tous sur **[Hugging Face](https://huggingface.co/datasets/Professorminta/mande-ia-bambara-lexicon)** : corrections et ajouts bienvenus.
+> **Tu parles bambara ?** Lis quelques phrases à voix haute sur **[data.mintaservices.com](https://data.mintaservices.com)** : chaque voix validée enrichit le corpus qui servira à entraîner Mande-IA.
+> Notre lexique trilingue est ouvert à tous sur **[Hugging Face](https://huggingface.co/datasets/Professorminta/mande-ia-bambara-lexicon)** : corrections et ajouts bienvenus.
 > Une ⭐ sur **[Mande-IA](https://github.com/Professor-minta/Mande-IA)** aide le projet à être vu.
 
 <br>
