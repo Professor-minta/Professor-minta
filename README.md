@@ -4,22 +4,53 @@
 
 <a href="https://ia.mintaservices.com"><img src="assets/profil/banniere.svg" width="100%" alt="Mande-IA, une IA qui parle bambara, français et anglais, par Minta Services"></a>
 
-### Professeur Issa Minta · Ingénieur Full-Stack IA autodidacte du Mali 🇲🇱
+### Professor Issa Minta · AI Engineer & Full-Stack Infrastructure Developer
 
-*Créateur de **Mande-IA** · Fondateur de **Minta Services** & **Minta Academy***
+*Founder of **Minta Services** · Creator of **Mande-IA** · Based in Mali 🇲🇱*
 
-**Builder & Defender** · infrastructure souveraine, IA et sécurité appliquée
-
-<sub>Self-taught full-stack AI engineer from Mali, building Mande-IA, an AI assistant that speaks Bambara, French and English.</sub>
+**Remote collaboration · Open source · AI research · International teams**
 
 <br>
 
-[![Essayer Mande-IA](https://img.shields.io/badge/Essayer_Mande--IA-00e5ff?style=for-the-badge&labelColor=07090f)](https://ia.mintaservices.com)
+[![Try Mande-IA](https://img.shields.io/badge/Try_Mande--IA-00e5ff?style=for-the-badge&labelColor=07090f)](https://ia.mintaservices.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp_+223_92_27_58_84-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=07090f)](https://wa.me/22392275884?text=I%20ni%20ce)
 [![Site](https://img.shields.io/badge/mintaservices.com-ffb700?style=for-the-badge&labelColor=07090f)](https://mintaservices.com)
 [![Academy](https://img.shields.io/badge/Minta_Academy-e8953a?style=for-the-badge&labelColor=07090f)](https://mintaservices.com/academy/)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-Professorminta-FFD21E?style=for-the-badge&logo=huggingface&logoColor=FFD21E&labelColor=07090f)](https://huggingface.co/Professorminta)
 
 </div>
+
+<br>
+
+## ✦ About
+
+I build **Mande-IA**, an open initiative for AI in Bambara, French and English, and I run the infrastructure behind it myself: domains, servers, models and the community data platform.
+
+**Focus areas**
+
+- African language AI and NLP, starting with Bambara
+- LLM applications and local inference (Ollama, WebLLM)
+- Linux, cloud and DevOps (DigitalOcean VPS, aaPanel, Nginx)
+- Node.js and full-stack engineering
+- Open-source research and collaboration
+
+**Mande-IA at a glance (honest status)**
+
+| | |
+|:--|:--|
+| Released models | [v4](https://huggingface.co/Professorminta/mande-ia.v4) (Llama 3.1 8B) and [v3](https://huggingface.co/Professorminta/mande-ia.v3) (Llama 3.2 3B), prompt-configured: Meta's weights, not fine-tuned |
+| Browser demo | [Mande-IA Chat](https://huggingface.co/spaces/Professorminta/mande-ia-chat) on Hugging Face (WebGPU) |
+| Open data | [Bambara lexicon](https://huggingface.co/datasets/Professorminta/mande-ia-bambara-lexicon): 54 trilingual sentences, CC BY 4.0, not yet reviewed by other speakers |
+| Evaluation | [Method and scripts](https://github.com/Professor-minta/Mande-IA/tree/main/evaluation) published, no scores yet: we need Bambara speakers as blind reviewers |
+| Next | [Roadmap](https://github.com/Professor-minta/Mande-IA/blob/main/ROADMAP.md) · [Contributing](https://github.com/Professor-minta/Mande-IA/blob/main/CONTRIBUTING.md) |
+
+**Looking for collaborators** in Bambara data, evaluation, training and deployment: **[issa@mintaservices.com](mailto:issa@mintaservices.com)**
+
+<br>
+
+---
+
+<div align="center"><sub><b>🇫🇷 En français</b> · la suite du profil présente nos services pour le public au Mali et en Afrique de l'Ouest</sub></div>
 
 <br>
 
